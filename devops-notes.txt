@@ -1,0 +1,3 @@
+DevOps combines development and operations.
+DevOps improves collaboration.
+DevOps supports automation.
