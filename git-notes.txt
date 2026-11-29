@@ -5,3 +5,4 @@ Git supports branching.
 Git supports merging.
 Git tracks project history.
 GitHub hosts remote repositories.
+Practice line A.
