@@ -2,7 +2,7 @@
 
 I am learning Git commands and GitHub.
 
-I have practiced:
+I have practiced:-
 - Git clone
 - Git add
 - Git commit
